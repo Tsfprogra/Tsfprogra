@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="275" viewBox="0 0 1000 275" role="img" aria-labelledby="title desc">
+<title id="title">Thiare Saavedra — Engineering student</title><desc id="desc">Motorsport-inspired navy banner with racing stripes, a circuit outline, and telemetry details.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#081329"/><stop offset="1" stop-color="#192F54"/></linearGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#9FB6DA" stroke-opacity=".06"/></pattern>
+ <pattern id="checks" width="16" height="16" patternUnits="userSpaceOnUse"><path d="M0 0H8V8H0ZM8 8H16V16H8Z" fill="#B5C6E3" opacity=".23"/></pattern>
+ <clipPath id="clip"><rect width="1000" height="275" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#clip)">
+<rect width="1000" height="275" fill="url(#bg)"/><rect width="1000" height="275" fill="url(#grid)"/>
+<g fill="#AEC2E7" opacity=".035"><path d="M740 0H780L620 275H580Z"/><path d="M810 0H850L690 275H650Z"/><path d="M880 0H920L760 275H720Z"/><path d="M950 0H990L830 275H790Z"/></g>
+<path d="M938 0H959L811 275H790Z" fill="#EA263D"/><path d="M966 0H974L826 275H818Z" fill="#F5BB38"/>
+<g transform="translate(704 56)" opacity=".7"><path d="M17 13L92 7Q110 6 115 24L124 65Q129 79 114 85L85 96Q72 101 76 117L83 142Q86 157 72 164L42 176Q25 183 19 169L8 140Q3 127 13 118L42 94Q55 82 48 66L19 38Q5 26 17 13Z" fill="none" stroke="#102039" stroke-width="10" stroke-linejoin="round"/><path d="M17 13L92 7Q110 6 115 24L124 65Q129 79 114 85L85 96Q72 101 76 117L83 142Q86 157 72 164L42 176Q25 183 19 169L8 140Q3 127 13 118L42 94Q55 82 48 66L19 38Q5 26 17 13Z" fill="none" stroke="#9DB6DE" stroke-width="3" stroke-linejoin="round"/><path d="M17 13L92 7Q110 6 115 24L124 65" stroke="#F44D5E" stroke-width="4" fill="none"/><path d="M7 143L21 138" stroke="#F5BB38" stroke-width="3"/></g>
+<g font-family="Arial, Helvetica, sans-serif"><text x="40" y="43" fill="#A1B7DA" font-family="monospace" font-size="15" letter-spacing="3">ENGINEERING / DEVELOPMENT / 01</text>
+<text x="37" y="116" fill="#FFFFFF" font-size="54" font-weight="bold" letter-spacing=".5">THIARE SAAVEDRA</text>
+<text x="40" y="151" fill="#C1D1EB" font-size="22">Informatics &amp; Telecommunications Engineering</text>
+<text x="40" y="201" fill="#FFFFFF" font-size="19" font-style="italic">Driven by curiosity. Engineered for performance.</text>
+<text x="40" y="248" fill="#A1B7DA" font-family="monospace" font-size="12" letter-spacing="2">UDP / CHILE</text><text x="631" y="248" fill="#A1B7DA" font-family="monospace" font-size="11" letter-spacing="1">CONCEPT CIRCUIT</text></g>
+<path d="M40 219H103" stroke="#EA263D" stroke-width="5"/><path d="M111 219H136" stroke="#F5BB38" stroke-width="5"/><rect x="981" y="199" width="19" height="76" fill="url(#checks)"/>
+</g></svg>
