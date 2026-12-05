@@ -1,52 +1,54 @@
 <div align="center">
-
-<img src="./racing-header.svg" alt="Thiare Saavedra — Engineering and motorsport" width="100%" />
-
-![Engineering student](https://img.shields.io/badge/ENGINEERING_STUDENT-172D53?style=flat-square)
-![Chile](https://img.shields.io/badge/CHILE-E32636?style=flat-square)
-![Motorsport](https://img.shields.io/badge/MOTORSPORT-F5BB38?style=flat-square&labelColor=172D53)
-
+  <img src="./racing-header.svg" width="100%" alt="Thiare Saavedra — Informatics and Telecommunications Engineering" />
+  <br />
+  <img src="https://img.shields.io/badge/UDP-ENGINEERING-172D53?style=flat-square&amp;labelColor=101B30" alt="UDP Engineering" />
+  <img src="https://img.shields.io/badge/BASED_IN-CHILE-EA263D?style=flat-square&amp;labelColor=101B30" alt="Chile" />
+  <img src="https://img.shields.io/badge/INTEREST-MOTORSPORT-F5BB38?style=flat-square&amp;labelColor=101B30" alt="Motorsport" />
+  <h3>Software &nbsp;·&nbsp; Systems &nbsp;·&nbsp; Optimization</h3>
 </div>
 
-## 01 / About me
+## 01 / Driver Profile
 
-I'm an Informatics and Telecommunications Engineering student at Universidad Diego Portales, Chile. I'm interested in software development, computer systems, optimization and the intersection between technology and motorsport.
+I'm an **Informatics and Telecommunications Engineering student** at Universidad Diego Portales, Chile. I enjoy exploring how software and computer systems work, solving problems through code, and understanding how technology can improve performance.
 
-## 02 / Technical skills
+My long-term goal is to bring engineering and software development into the world of motorsport.
 
-**Programming languages**
+## 02 / Technical Setup
 
-[![Languages](https://skillicons.dev/icons?i=java,c)](https://skillicons.dev)
+**Languages & web technologies**
 
-**Tools & technologies**
+<img src="https://skillicons.dev/icons?i=java,c,cpp,python,html,css,js&amp;perline=7" alt="Java, C, C++, Python, HTML, CSS and JavaScript" />
 
-[![Tools](https://skillicons.dev/icons?i=git,github,linux,maven,idea,vscode)](https://skillicons.dev)
+**Development tools**
 
-## 03 / Featured projects
+<img src="https://skillicons.dev/icons?i=git,github,linux,idea,vscode&amp;perline=7" alt="Git, GitHub, Linux, IntelliJ IDEA and Visual Studio Code" />
 
-| Project | Description |
+## 03 / Project Garage
+
+Selected academic and collaborative projects — click any card to explore its repository.
+
+<div align="center">
+  <a href="https://github.com/yomar21/tarea3-sistemas-operativos"><img src="./project-01.svg" width="48%" alt="File Allocation Simulator — Virtual disk simulation in C17." /></a>
+  <a href="https://github.com/Tsfprogra/LAB-3"><img src="./project-02.svg" width="48%" alt="Algorithm Benchmark — Comparison of search and sorting methods." /></a>
+  <br />
+  <a href="https://github.com/Tsfprogra/LAB-2"><img src="./project-03.svg" width="48%" alt="Voting System — Vote and candidate management in Java." /></a>
+  <a href="https://github.com/Tsfprogra/LAB-1-EDA-"><img src="./project-04.svg" width="48%" alt="Vigenère Cipher — Classical text encryption project." /></a>
+</div>
+
+## 04 / Development Roadmap
+
+| Current focus | Future direction |
 | :--- | :--- |
-| [File Allocation Simulator](https://github.com/yomar21/tarea3-sistemas-operativos) | Collaborative operating systems project comparing file allocation strategies. |
-| [Vigenère Cipher](https://github.com/Tsfprogra/LAB-1-EDA-) | Classical encryption algorithm. |
-| [Data Structures — Lab 2](https://github.com/Tsfprogra/LAB-2) | Academic programming project. |
-| [Data Structures — Lab 3](https://github.com/Tsfprogra/LAB-3) | Academic programming project. |
+| Software development and data structures | Motorsport software and telemetry |
+| Operating systems and computer architecture | Data analysis and simulation |
+| Computer networks and optimization | Performance-driven engineering |
 
-## 04 / Engineering interests
-
-`Software Development` · `Computer Architecture` · `Operating Systems` · `Algorithms` · `Computer Networks` · `Optimization` · `Motorsport Technology`
-
-## 05 / GitHub activity
+## 05 / Telemetry
 
 <div align="center">
-
-<img src="https://streak-stats.demolab.com?user=Tsfprogra&theme=github-dark-blue&hide_border=true" width="85%" alt="GitHub contribution streak statistics" />
-
+  <a href="https://github.com/Tsfprogra?tab=overview"><img src="https://streak-stats.demolab.com?user=Tsfprogra&amp;background=101B30&amp;ring=EA263D&amp;fire=F5BB38&amp;currStreakLabel=F5BB38&amp;currStreakNum=F1F5FC&amp;sideNums=F1F5FC&amp;sideLabels=A1B7DA&amp;dates=A1B7DA&amp;hide_border=true" width="85%" alt="GitHub contribution streak statistics" /></a>
 </div>
 
----
-
 <div align="center">
-
-**ALWAYS IN DEVELOPMENT**
-
+  <img src="./racing-footer.svg" width="100%" alt="Always in development — Learn. Build. Iterate." />
 </div>
